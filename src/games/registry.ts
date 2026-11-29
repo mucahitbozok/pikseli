@@ -25,6 +25,10 @@ const GAME_LOADERS: Record<string, GameLauncher> = {
     const mod = await import("./bilgi-duellosu/QuizDuelGame");
     return mod.launchQuizDuelGame(container, mode, callbacks, gradeLevel);
   },
+  labirent: async (container, mode, callbacks, gradeLevel = "1-4") => {
+    const mod = await import("./labirent/MazeGame");
+    return mod.launchMazeGame(container, mode, callbacks, gradeLevel);
+  },
 };
 
 export function hasGameLauncher(slug: string): boolean {

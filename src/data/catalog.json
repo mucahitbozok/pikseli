@@ -192,18 +192,21 @@
     "id": "labirent",
     "slug": "labirent",
     "title": "Labirent",
-    "shortDescription": "Pikseli'ye engelleri aşarak çıkış kapısına ulaşmasında yardım et!",
+    "shortDescription": "Pikseli'ye engelleri aşarak çıkış bayrağına ulaşmasında yardım et!",
     "howToPlay": [
-      "Yön tuşları veya parmağınla yolu çizerek çıkışa ilerle."
+      "Sağdaki yön oklarına dokunarak veya klavye ok tuşlarıyla hareket et.",
+      "Yoldaki yıldızları toplayarak ekstra puan kazan.",
+      "3 bölümü tamamlayarak çıkış bayrağına ulaş!"
     ],
     "coverGradient": "from-[#63C98B] to-[#0D9488]",
     "accentColor": "#63C98B",
     "icon": "map",
     "category": "logic-puzzle",
     "playerModes": ["1p"],
+    "supportsGradeLevel": true,
     "gradeRange": "1-7. Sınıf",
     "route": "/oyunlar/labirent",
-    "isPublished": false,
+    "isPublished": true,
     "featured": true
   },
   {
