@@ -1,0 +1,227 @@
+[
+  {
+    "id": "hafiza-kartlari",
+    "slug": "hafiza-kartlari",
+    "title": "Hafıza Kartları",
+    "shortDescription": "Kapalı kartları çevir, aynı sembolleri en az hamlede eşleştir!",
+    "howToPlay": [
+      "Sırayla iki kart aç ve aynı simgeleri bul.",
+      "İki kişilik modda doğru eşleşme yapan oyuncu puan kazanır ve tekrar oynar.",
+      "Tüm çiftler açıldığında en yüksek puanı toplayan kazanır."
+    ],
+    "coverGradient": "from-[#00A6A6] to-[#0E7490]",
+    "accentColor": "#00A6A6",
+    "icon": "layers",
+    "category": "memory-attention",
+    "playerModes": ["1p", "2p"],
+    "supportsGradeLevel": true,
+    "gradeRange": "1-8. Sınıf",
+    "route": "/oyunlar/hafiza-kartlari",
+    "isPublished": true,
+    "featured": true
+  },
+  {
+    "id": "esini-bul",
+    "slug": "esini-bul",
+    "title": "Eşini Bul",
+    "shortDescription": "Hedef görselin aynısını kalabalık panoda herkesten önce yakala!",
+    "howToPlay": [
+      "Ortadaki veya üstteki hedef nesneye dikkatle bak.",
+      "Kendi oyun alanındaki eşleşen simgeye dokun veya tıkla.",
+      "İki kişilik modda solda Oyuncu 1, sağda Oyuncu 2 aynı anda yarışır!"
+    ],
+    "coverGradient": "from-[#FFB547] to-[#F97316]",
+    "accentColor": "#FFB547",
+    "icon": "sparkles",
+    "category": "memory-attention",
+    "playerModes": ["1p", "2p"],
+    "gradeRange": "1-6. Sınıf",
+    "route": "/oyunlar/esini-bul",
+    "isPublished": true,
+    "featured": true
+  },
+  {
+    "id": "bilgi-duellosu",
+    "slug": "bilgi-duellosu",
+    "title": "Bilgi Düellosu",
+    "shortDescription": "Aynı ekranda iki kişilik hızlı soru-cevap yarışması!",
+    "howToPlay": [
+      "Ekranın sol tarafı Oyuncu 1, sağ tarafı Oyuncu 2 içindir.",
+      "Ortadaki soruyu oku ve doğru seçeneğe rakibinden önce dokun.",
+      "Doğru cevap puan kazandırır; yanlış cevap rakibe fırsat verir."
+    ],
+    "coverGradient": "from-[#8067DC] to-[#5B21B6]",
+    "accentColor": "#8067DC",
+    "icon": "trophy",
+    "category": "two-player",
+    "playerModes": ["2p"],
+    "supportsGradeLevel": true,
+    "gradeRange": "2-8. Sınıf",
+    "route": "/oyunlar/bilgi-duellosu",
+    "isPublished": true,
+    "featured": true
+  },
+  {
+    "id": "kelime-avi",
+    "slug": "kelime-avi",
+    "title": "Kelime Avı",
+    "shortDescription": "Karışık harf tablosunun içinde gizlenen kelimeleri bul.",
+    "howToPlay": [
+      "Listelenen hedef kelimeleri harf ızgarasında ara.",
+      "Başlangıç harfinden bitiş harfine doğru çizerek işaretle."
+    ],
+    "coverGradient": "from-[#FF6B6B] to-[#E11D48]",
+    "accentColor": "#FF6B6B",
+    "icon": "search",
+    "category": "word",
+    "playerModes": ["1p"],
+    "gradeRange": "2-8. Sınıf",
+    "route": "/oyunlar/kelime-avi",
+    "isPublished": false,
+    "featured": true
+  },
+  {
+    "id": "dogru-mu-yanlis-mi",
+    "slug": "dogru-mu-yanlis-mi",
+    "title": "Doğru mu Yanlış mı?",
+    "shortDescription": "Ekrandaki ifadelerin doğru ya da yanlış olduğuna hızla karar ver.",
+    "howToPlay": [
+      "Cümleyi dikkatle oku ve süre dolmadan kararını ver."
+    ],
+    "coverGradient": "from-[#63C98B] to-[#059669]",
+    "accentColor": "#63C98B",
+    "icon": "check-circle",
+    "category": "two-player",
+    "playerModes": ["1p", "2p"],
+    "gradeRange": "1-8. Sınıf",
+    "route": "/oyunlar/dogru-mu-yanlis-mi",
+    "isPublished": false,
+    "featured": false
+  },
+  {
+    "id": "yapboz",
+    "slug": "yapboz",
+    "title": "Yapboz",
+    "shortDescription": "Parçaları doğru yerlerine sürükleyerek resmi tamamla.",
+    "howToPlay": [
+      "Yapboz parçalarını tutup uygun boşluğa yerleştir."
+    ],
+    "coverGradient": "from-[#FFB547] to-[#D97706]",
+    "accentColor": "#FFB547",
+    "icon": "puzzle",
+    "category": "logic-puzzle",
+    "playerModes": ["1p"],
+    "gradeRange": "1-5. Sınıf",
+    "route": "/oyunlar/yapboz",
+    "isPublished": false,
+    "featured": true
+  },
+  {
+    "id": "siralamayi-bul",
+    "slug": "siralamayi-bul",
+    "title": "Sıralamayı Bul",
+    "shortDescription": "Sayı, boyut veya mantıksal örüntüye göre doğru sırayı kur.",
+    "howToPlay": [
+      "Verilen öğeleri küçükten büyüğe veya mantıksal sıraya diz."
+    ],
+    "coverGradient": "from-[#00A6A6] to-[#14B8A6]",
+    "accentColor": "#00A6A6",
+    "icon": "list-ordered",
+    "category": "logic-puzzle",
+    "playerModes": ["1p", "2p"],
+    "gradeRange": "1-6. Sınıf",
+    "route": "/oyunlar/siralamayi-bul",
+    "isPublished": false,
+    "featured": false
+  },
+  {
+    "id": "farkli-olani-bul",
+    "slug": "farkli-olani-bul",
+    "title": "Farklı Olanı Bul",
+    "shortDescription": "Grup içindeki kural dışı veya farklı detaya sahip öğeyi seç.",
+    "howToPlay": [
+      "Benzer görünen nesneleri incele ve farklı olanı işaretle."
+    ],
+    "coverGradient": "from-[#8067DC] to-[#6366F1]",
+    "accentColor": "#8067DC",
+    "icon": "eye",
+    "category": "memory-attention",
+    "playerModes": ["1p", "2p"],
+    "gradeRange": "1-6. Sınıf",
+    "route": "/oyunlar/farkli-olani-bul",
+    "isPublished": false,
+    "featured": false
+  },
+  {
+    "id": "hizli-cevap",
+    "slug": "hizli-cevap",
+    "title": "Hızlı Cevap",
+    "shortDescription": "Zamanla yarışırken rakibinden önce doğru butona bas!",
+    "howToPlay": [
+      "Soruyu görür görmez kendi tarafındaki doğru cevaba dokun."
+    ],
+    "coverGradient": "from-[#FF6B6B] to-[#F97316]",
+    "accentColor": "#FF6B6B",
+    "icon": "zap",
+    "category": "two-player",
+    "playerModes": ["2p"],
+    "gradeRange": "3-8. Sınıf",
+    "route": "/oyunlar/hizli-cevap",
+    "isPublished": false,
+    "featured": false
+  },
+  {
+    "id": "gizli-resim",
+    "slug": "gizli-resim",
+    "title": "Gizli Resim",
+    "shortDescription": "Renkli sahnenin içine saklanmış nesneleri tek tek keşfet.",
+    "howToPlay": [
+      "Alt listede istenen nesneleri resmin içinde bulup dokun."
+    ],
+    "coverGradient": "from-[#63C98B] to-[#10B981]",
+    "accentColor": "#63C98B",
+    "icon": "compass",
+    "category": "memory-attention",
+    "playerModes": ["1p"],
+    "gradeRange": "1-5. Sınıf",
+    "route": "/oyunlar/gizli-resim",
+    "isPublished": false,
+    "featured": false
+  },
+  {
+    "id": "labirent",
+    "slug": "labirent",
+    "title": "Labirent",
+    "shortDescription": "Pikseli'ye engelleri aşarak çıkış kapısına ulaşmasında yardım et!",
+    "howToPlay": [
+      "Yön tuşları veya parmağınla yolu çizerek çıkışa ilerle."
+    ],
+    "coverGradient": "from-[#63C98B] to-[#0D9488]",
+    "accentColor": "#63C98B",
+    "icon": "map",
+    "category": "logic-puzzle",
+    "playerModes": ["1p"],
+    "gradeRange": "1-7. Sınıf",
+    "route": "/oyunlar/labirent",
+    "isPublished": false,
+    "featured": true
+  },
+  {
+    "id": "sekil-ve-renk-eslestirme",
+    "slug": "sekil-ve-renk-eslestirme",
+    "title": "Şekil ve Renk Eşleştirme",
+    "shortDescription": "Geometrik şekilleri ve renkleri doğru kutularla eşleştir.",
+    "howToPlay": [
+      "Yukarıdan gelen şekli uygun renk ve şekil yuvasına yönlendir."
+    ],
+    "coverGradient": "from-[#00A6A6] to-[#8067DC]",
+    "accentColor": "#00A6A6",
+    "icon": "shapes",
+    "category": "logic-puzzle",
+    "playerModes": ["1p", "2p"],
+    "gradeRange": "1-4. Sınıf",
+    "route": "/oyunlar/sekil-ve-renk-eslestirme",
+    "isPublished": false,
+    "featured": false
+  }
+]

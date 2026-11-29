@@ -1,0 +1,42 @@
+[
+  {
+    "id": "all",
+    "label": "Tüm Oyunlar",
+    "description": "PİKSELİ dünyasındaki bütün eğitici oyunları keşfet.",
+    "color": "#00A6A6",
+    "bgClass": "bg-[#00A6A6]",
+    "icon": "gamepad"
+  },
+  {
+    "id": "two-player",
+    "label": "İki Kişilik Oyunlar",
+    "description": "Aynı ekranda arkadaşınla yan yana yarış!",
+    "color": "#FFB547",
+    "bgClass": "bg-[#FFB547]",
+    "icon": "users"
+  },
+  {
+    "id": "memory-attention",
+    "label": "Hafıza ve Dikkat",
+    "description": "Görsel hafızanı ve odaklanma hızını güçlendir.",
+    "color": "#8067DC",
+    "bgClass": "bg-[#8067DC]",
+    "icon": "brain"
+  },
+  {
+    "id": "word",
+    "label": "Kelime Oyunları",
+    "description": "Kelime dağarcığını ve hızlı okuma becerini geliştir.",
+    "color": "#FF6B6B",
+    "bgClass": "bg-[#FF6B6B]",
+    "icon": "type"
+  },
+  {
+    "id": "logic-puzzle",
+    "label": "Mantık ve Zekâ",
+    "description": "Örüntüleri çöz, strateji kur ve sonuca ulaş.",
+    "color": "#63C98B",
+    "bgClass": "bg-[#63C98B]",
+    "icon": "lightbulb"
+  }
+]

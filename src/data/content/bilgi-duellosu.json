@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "gradeLevel": "1-4",
+    "question": "'Büyük' kelimesinin zıt anlamlısı hangisidir?",
+    "options": ["Geniş", "Küçük", "Uzun", "İri"],
+    "correctIndex": 1
+  },
+  {
+    "id": 2,
+    "gradeLevel": "1-4",
+    "question": "Bir yılda kaç mevsim vardır?",
+    "options": ["2", "3", "4", "6"],
+    "correctIndex": 2
+  },
+  {
+    "id": 3,
+    "gradeLevel": "1-4",
+    "question": "3 + 5 + 7 işleminin sonucu kaçtır?",
+    "options": ["13", "14", "15", "16"],
+    "correctIndex": 2
+  },
+  {
+    "id": 4,
+    "gradeLevel": "1-4",
+    "question": "Hangi organımız görmemizi sağlar?",
+    "options": ["Kulak", "Göz", "Burun", "Dil"],
+    "correctIndex": 1
+  },
+  {
+    "id": 5,
+    "gradeLevel": "1-4",
+    "question": "Alfabemizde kaç tane sesli (ünlü) harf vardır?",
+    "options": ["6", "8", "10", "12"],
+    "correctIndex": 1
+  },
+  {
+    "id": 6,
+    "gradeLevel": "1-4",
+    "question": "Bir haftada kaç gün vardır?",
+    "options": ["5", "6", "7", "8"],
+    "correctIndex": 2
+  },
+  {
+    "id": 7,
+    "gradeLevel": "1-4",
+    "question": "Suyun donma noktası kaç °C'dir?",
+    "options": ["0 °C", "10 °C", "50 °C", "100 °C"],
+    "correctIndex": 0
+  },
+  {
+    "id": 8,
+    "gradeLevel": "1-4",
+    "question": "4 × 6 işleminin sonucu kaçtır?",
+    "options": ["18", "20", "24", "28"],
+    "correctIndex": 2
+  },
+  {
+    "id": 9,
+    "gradeLevel": "1-4",
+    "question": "Trafik ışıklarında 'Dur' anlamına gelen renk hangisidir?",
+    "options": ["Yeşil", "Sarı", "Mavi", "Kırmızı"],
+    "correctIndex": 3
+  },
+  {
+    "id": 10,
+    "gradeLevel": "1-4",
+    "question": "Dünya'mızın doğal uydusu hangisidir?",
+    "options": ["Güneş", "Ay", "Mars", "Venüs"],
+    "correctIndex": 1
+  },
+  {
+    "id": 11,
+    "gradeLevel": "5-8",
+    "question": "Güneş sistemimizdeki en büyük gezegen hangisidir?",
+    "options": ["Mars", "Jüpiter", "Venüs", "Satürn"],
+    "correctIndex": 1
+  },
+  {
+    "id": 12,
+    "gradeLevel": "5-8",
+    "question": "Bir üçgenin iç açıları toplamı kaç derecedir?",
+    "options": ["90°", "180°", "270°", "360°"],
+    "correctIndex": 1
+  },
+  {
+    "id": 13,
+    "gradeLevel": "5-8",
+    "question": "Aşağıdakilerden hangisi bir asal sayıdır?",
+    "options": ["9", "15", "17", "21"],
+    "correctIndex": 2
+  },
+  {
+    "id": 14,
+    "gradeLevel": "5-8",
+    "question": "Bitkilerin kendi besinini üretmesini sağlayan olay nedir?",
+    "options": ["Solunum", "Fotosentez", "Buharlaşma", "Yoğuşma"],
+    "correctIndex": 1
+  },
+  {
+    "id": 15,
+    "gradeLevel": "5-8",
+    "question": "Türkiye'nin en yüksek dağı hangisidir?",
+    "options": ["Erciyes", "Uludağ", "Ağrı Dağı", "Kaçkar"],
+    "correctIndex": 2
+  },
+  {
+    "id": 16,
+    "gradeLevel": "5-8",
+    "question": "12² (12'nin karesi) kaçtır?",
+    "options": ["124", "132", "144", "156"],
+    "correctIndex": 2
+  },
+  {
+    "id": 17,
+    "gradeLevel": "5-8",
+    "question": "Hücrede enerji üretiminden sorumlu organel hangisidir?",
+    "options": ["Ribozom", "Mitokondri", "Golgi", "Koful"],
+    "correctIndex": 1
+  },
+  {
+    "id": 18,
+    "gradeLevel": "5-8",
+    "question": "1 kilometre kaç metredir?",
+    "options": ["100", "500", "1000", "10000"],
+    "correctIndex": 2
+  },
+  {
+    "id": 19,
+    "gradeLevel": "5-8",
+    "question": "200 sayısının %25'i kaçtır?",
+    "options": ["25", "40", "50", "75"],
+    "correctIndex": 2
+  },
+  {
+    "id": 20,
+    "gradeLevel": "5-8",
+    "question": "Elektrik akımının birimi aşağıdakilerden hangisidir?",
+    "options": ["Volt", "Amper", "Watt", "Joule"],
+    "correctIndex": 1
+  }
+]

@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --pikseli-teal: #00A6A6;
+  --pikseli-yellow: #FFB547;
+  --pikseli-coral: #FF6B6B;
+  --pikseli-purple: #8067DC;
+  --pikseli-green: #63C98B;
+  --pikseli-bg: #F7F5EF;
+  --pikseli-ink: #1E293B;
+}
+
+html,
+body {
+  background-color: var(--pikseli-bg);
+  color: var(--pikseli-ink);
+  font-family: var(--font-nunito), system-ui, -apple-system, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-fredoka), var(--font-nunito), system-ui, sans-serif;
+}
+
+/* Akıllı tahta ve dokunmatik ekranlarda istenmeyen kaydırma ve seçimi engelle */
+.game-canvas-surface {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.touch-btn {
+  touch-action: manipulation;
+  user-select: none;
+}
